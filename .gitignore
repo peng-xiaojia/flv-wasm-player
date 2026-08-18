@@ -1,0 +1,16 @@
+node_modules
+dist
+dist.zip
+.DS_Store
+*.log
+*.local
+.npm-cache
+
+# C 解码器：第三方源码与本地编译产物不入库（public/ 已带编译好的 wasm，可直接跑）
+c-decoder/openh264/
+c-decoder/debug/
+c-decoder/flv-h264-decoder.js
+c-decoder/flv-h264-decoder.wasm
+
+# 测试截图产物
+test/screenshot.png

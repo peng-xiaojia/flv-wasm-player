@@ -1,0 +1,22 @@
+{
+  "headers": [
+    {
+      "source": "/(.*).wasm",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/wasm"
+        }
+      ]
+    },
+    {
+      "source": "/(.*).flv",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "video/x-flv"
+        }
+      ]
+    }
+  ]
+}

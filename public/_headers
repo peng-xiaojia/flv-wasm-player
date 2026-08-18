@@ -1,0 +1,6 @@
+/*.wasm
+  Content-Type: application/wasm
+  Cache-Control: public, max-age=31536000, immutable
+
+/*.flv
+  Content-Type: video/x-flv
